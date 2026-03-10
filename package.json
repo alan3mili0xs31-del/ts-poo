@@ -1,0 +1,20 @@
+{
+  "name": "ts-poo",
+  "version": "1.0.0",
+  "description": "This is the third chapter of my ts learning journey!",
+  "homepage": "https://github.com/alan3mili0xs31-del/ts-poo#readme",
+  "bugs": {
+    "url": "https://github.com/alan3mili0xs31-del/ts-poo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alan3mili0xs31-del/ts-poo.git"
+  },
+  "license": "MIT",
+  "author": "Alan Olaya Toscano <alan3mili0xs31@gmail.com>",
+  "type": "modules",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
